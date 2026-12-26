@@ -1,7 +1,7 @@
 <!--
   Official GitHub profile of Arvind Kumar Sahu (arvind-sahu / gopherarvind)
   Search: Arvind Kumar Sahu · Arvind Sahu · Arvind Kumar Sahu MERN · Node.js · NestJS · Golang
-  Last updated: September 2026
+  Last updated: December 2026
 -->
 
 <div align="center">
@@ -78,7 +78,7 @@ Backend-focused full-stack / **MERN** engineer with **6+ years** building scalab
 
 I am a **Node.js developer**, **Golang developer**, **NestJS developer**, **MERN stack developer**, **senior backend developer**, and **full-stack developer with AWS** — an **end-to-end developer** who owns architecture, APIs, data, cloud, and delivery.
 
-- **Now:** Software Engineer @ Stealth Startup · immediately available
+- **Now:** Senior Software Engineer @ Stealth Startup (since Dec 2025) · immediately available
 - **Focus:** Node.js / NestJS, Golang, MERN (MongoDB · Express · React · Node), AWS, event-driven microservices
 - **Strengths:** SaaS integrations, payment gateways, Redis + PostgreSQL + DynamoDB, production reliability
 - **Education:** B.Tech CSE, **IIIT Nagpur** · CGPA **7.88** · **GATE 2022 AIR 1800**
@@ -94,7 +94,7 @@ I am a **Node.js developer**, **Golang developer**, **NestJS developer**, **MERN
 | Experience | Integrations | Automation | Latency |
 | :---: | :---: | :---: | :---: |
 | **6+ years** as SSE / backend | **380+** SaaS apps (Aquera) | **70%** faster HR–IT onboarding | **40%** faster payment APIs |
-| IIIT Nagpur · GATE AIR 1800 | Workday, ADP, Dayforce, Zoho | Event-driven Golang + NestJS | ~10K RPS readiness at Tilli |
+| IIIT Nagpur · GATE AIR 1800 | Workday, ADP, Dayforce, Zoho | Event-driven Golang + NestJS | **30M+** transactions · ~10K RPS at Tilli |
 
 </div>
 
@@ -124,17 +124,10 @@ This is the stack behind a **backend developer with AWS** who can still ship the
 
 ### Stealth Startup
 
-**Software Engineer** · Jun 2026 – Present
+**Senior Software Engineer** · Dec 2025 – Present
 
 - Own architecture and end-to-end delivery of production services — Node.js, NestJS, Golang, AWS.
 - Senior-scope backend work: scalability, reliability, observability.
-
-### InCommon
-
-**Senior Software Engineer** · Dec 2025 – Apr 2026
-
-- SSE on **Autodesk Assistant** for **Revit** and **AutoCAD**.
-- Senior ownership of backend services, integrations, and delivery quality.
 
 ### Aquera · Bengaluru
 
@@ -151,7 +144,7 @@ This is the stack behind a **backend developer with AWS** who can still ship the
 
 - Built **Monay** — B2B/B2C global payment gateway (links, capture, refunds/voids, RBAC).
 - Built **Beacon** — invoice processing with ERP and BBPS integrations.
-- Payment platform at **~10K RPS** readiness; **40%** API latency reduction.
+- Handled **30M+ transactions** on the payment platform; **~10K RPS** readiness; **40%** API latency reduction.
 - Stack: Node.js, NestJS, Next.js, TypeScript, Express, MySQL, Redis, AWS, Swagger.
 
 ### SarvM.AI / EWNS Web Services
@@ -186,7 +179,7 @@ This is the stack behind a **backend developer with AWS** who can still ship the
     </td>
     <td width="50%" valign="top">
       <h3>Monay & Beacon · Tilli</h3>
-      <p>Fintech payment gateway and invoicing / BBPS product. RBAC, refunds, ~10K RPS readiness, 40% faster APIs.</p>
+      <p>Fintech payment gateway and invoicing / BBPS product. RBAC, refunds, 30M+ transactions handled, ~10K RPS readiness, 40% faster APIs.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
