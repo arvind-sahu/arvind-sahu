@@ -30,8 +30,8 @@
 
 ![Profile views](https://hits.sh/github.com/arvind-sahu.svg?style=flat-square&label=Profile%20views&color=00ADD8&labelColor=555555&extraCount=154)
 ![Open to Senior Software Engineer SSE Node.js NestJS Golang MERN AWS roles](https://img.shields.io/badge/Open%20to-Senior%20Software%20Engineer%20%7C%20SSE%20%7C%20Node.js%20%7C%20NestJS%20%7C%20Golang%20%7C%20MERN%20%7C%20AWS-238636?style=flat-square)
-![Location Bengaluru](https://img.shields.io/badge/Location-Bengaluru%20·%20Remote-0D1117?style=flat-square)
-![Immediate joiner](https://img.shields.io/badge/Immediate-Joiner-e8b070?style=flat-square)
+![Location Bengaluru](https://img.shields.io/badge/Location-Bengaluru%20·%20UTC%2B5%3A30-0D1117?style=flat-square)
+![Remote for US, UK and EU teams](https://img.shields.io/badge/Remote-US%20·%20UK%20·%20EU-e8b070?style=flat-square)
 
 </div>
 
@@ -41,7 +41,7 @@
 
 **Arvind Kumar Sahu** (`arvind-sahu` on [GitHub](https://github.com/arvind-sahu), `gopherarvind` on [LinkedIn](https://www.linkedin.com/in/gopherarvind/)) is a **Senior Software Engineer (SSE)** in Bengaluru. Also searched as **Arvind Sahu**. This is the **official GitHub profile of Arvind Kumar Sahu**.
 
-Official website: [https://arvind-sahu.github.io](https://arvind-sahu.github.io/) · Profiles: [profiles.html](https://arvind-sahu.github.io/profiles.html) · Resume: [HTML](https://arvind-sahu.github.io/resume.html) · [PDF](https://arvind-sahu.github.io/ArvindKumarSahu.pdf) · Bio: [Who is Arvind Kumar Sahu?](https://arvind-sahu.github.io/arvind-kumar-sahu.html) · Roles: [Senior Software Engineer / SSE](https://arvind-sahu.github.io/senior-software-engineer.html)
+Official website: [https://arvind-sahu.github.io](https://arvind-sahu.github.io/) · Work with me: [Hire](https://arvind-sahu.github.io/hire.html) · [Case studies](https://arvind-sahu.github.io/case-studies.html) · Profiles: [profiles.html](https://arvind-sahu.github.io/profiles.html) · Resume: [HTML](https://arvind-sahu.github.io/resume.html) · [PDF](https://arvind-sahu.github.io/ArvindKumarSahu.pdf) · Bio: [Who is Arvind Kumar Sahu?](https://arvind-sahu.github.io/arvind-kumar-sahu.html) · Roles: [Senior Software Engineer / SSE](https://arvind-sahu.github.io/senior-software-engineer.html)
 
 ### Search phrases that refer to this profile
 
@@ -78,7 +78,7 @@ Backend-focused full-stack / **MERN** engineer with **6+ years** building scalab
 
 I am a **Node.js developer**, **Golang developer**, **NestJS developer**, **MERN stack developer**, **senior backend developer**, and **full-stack developer with AWS** — an **end-to-end developer** who owns architecture, APIs, data, cloud, and delivery.
 
-- **Now:** Senior Software Engineer @ Stealth Startup (since Dec 2025) · immediately available
+- **Now:** Senior Software Engineer @ Stealth Startup (since Dec 2025) · open to remote roles and contracts with US, UK and EU teams
 - **Focus:** Node.js / NestJS, Golang, MERN (MongoDB · Express · React · Node), AWS, event-driven microservices
 - **Strengths:** SaaS integrations, payment gateways, Redis + PostgreSQL + DynamoDB, production reliability
 - **Education:** B.Tech CSE, **IIIT Nagpur** · CGPA **7.88** · **GATE 2022 AIR 1800**
@@ -296,7 +296,7 @@ This is the stack behind a **backend developer with AWS** who can still ship the
 ## Now / next
 
 ```text
-🔭  Immediately available — Senior Software Engineer / SSE / senior backend
+🔭  Open to remote roles and contracts — Senior Software Engineer / senior backend
 🌱  Deeper Golang, Kubernetes, and system design
 👯  Open to Node.js, NestJS, Golang, MERN, and AWS full-stack work
 💬  Ask me about NestJS, Gin, Redis, Postgres, DynamoDB, and production incidents
