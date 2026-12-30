@@ -211,7 +211,7 @@ This is the stack behind a **backend developer with AWS** who can still ship the
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://arvind-sahu.github.io">Personal portfolio</a></h3>
-      <p>Senior Software Engineer site with SEO for Arvind Kumar Sahu Node.js, NestJS, Golang, and MERN. Live on GitHub Pages.</p>
+      <p>Portfolio site with resume, <a href="https://arvind-sahu.github.io/case-studies.html">case studies</a> and a <a href="https://arvind-sahu.github.io/hire.html">hire page</a> for Node.js, NestJS, Golang and AWS work. Live on GitHub Pages.</p>
       <p>
         <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
         <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
